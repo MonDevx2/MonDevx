@@ -1,161 +1,90 @@
 <div align="center">
 
-<!-- Animated header banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mon%20%7C%20MonDevx&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=36&desc=Full%20Stack%20Developer%20%26%20AI%20Architect&descAlignY=58&descSize=20" width="100%" />
-
-<!-- Typing animation -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7FDBFF&center=true&vCenter=true&width=600&lines=Building+AI-Enhanced+Web+Apps+%F0%9F%9A%80;Full+Stack+%7C+Spring+Boot+%7C+React+%7C+Vue;LLM+%2B+Modern+Web+%3D+The+Future+%F0%9F%A4%96;Always+Learning%2C+Always+Building+%F0%9F%92%AA" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<!-- Profile views & followers -->
-<img src="https://komarev.com/ghpvc/?username=MonDevx&label=Profile%20Views&color=7fdbff&style=for-the-badge" alt="Profile Views" />
-&nbsp;
-<img src="https://img.shields.io/github/followers/MonDevx?label=Followers&style=for-the-badge&color=7fdbff&logo=github" alt="Followers" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Mon%20%7C%20MonDevx&fontSize=46&fontColor=fff&fontAlignY=36&desc=Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
 
 </div>
+
+# MonDevx
+
+Full Stack Developer ที่ทำงานทั้งฝั่งเว็บ มือถือ เดสก์ท็อป และ Backend สนใจการนำ AI มาช่วยในงานพัฒนาซอฟต์แวร์
+
+[![Profile Views](https://komarev.com/ghpvc/?username=MonDevx&label=Profile%20Views&color=0f2d5c&style=flat)](https://github.com/MonDevx)
+[![GitHub](https://img.shields.io/badge/GitHub-MonDevx-181717?logo=github&logoColor=white)](https://github.com/MonDevx)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Peemapod%20Neamkur-0077B5?logo=linkedin&logoColor=white)](https://th.linkedin.com/in/peemapod-neamkur-a3b6721a8)
+
+[ภาพรวม](#ภาพรวม) · [ผลงาน](#ผลงาน) · [เทคโนโลยีที่ใช้](#เทคโนโลยีที่ใช้) · [สถิติ GitHub](#สถิติ-github) · [ติดต่อ](#ติดต่อ) · [เอกสาร](#เอกสารประกอบ)
 
 ---
 
-## ⚡ About Me
+## ภาพรวม
 
-<img align="right" alt="Coding" width="300" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" />
+สวัสดีครับ ผมชื่อมน เป็น Full Stack Developer ทำงานตั้งแต่ออกแบบฐานข้อมูล เขียน API ไปจนถึงหน้าเว็บ แอปมือถือ และแอปเดสก์ท็อป
 
-Hi there! 👋 I'm **Mon**, a Full Stack Developer dedicated to **AI-Enhanced Web Development**.  
-I bridge the gap between robust engineering and intelligent automation.
+- งานที่ทำอยู่: ระบบ Full-Stack ขนาดกลาง เช่น ระบบโรงแรม และแพลตฟอร์มอสังหาริมทรัพย์
+- สิ่งที่กำลังศึกษา: การใช้ LLM ร่วมกับเว็บแอป, Rust, Kubernetes และเวิร์กโฟลว์อัตโนมัติด้วย n8n
+- เรื่องที่ถนัด: React, Next.js, Spring Boot, Flutter, Node.js และการเชื่อมต่อ AI เข้ากับระบบเดิม
 
-- 🌱 **Current Focus:** Mastering the synergy between **LLMs** and modern web frameworks
-- 🤖 **AI Explorer:** Building real-world apps powered by OpenAI, LangChain & local models
-- 🔭 **Working On:** Scalable full-stack systems with AI at the core
-- 💬 **Ask Me About:** React, Spring Boot, Node.js, AI Integration
-- ⚡ **Fun Fact:** I automate everything I do more than twice
+**เป้าหมายปี 2026**
 
-<br/>
+| หัวข้อ | รายละเอียด |
+| :--- | :--- |
+| AI-Driven UI | หน้าจอที่ปรับตามพฤติกรรมของผู้ใช้ |
+| Autonomous Workflows | CI/CD ที่แก้ปัญหาเองได้บางส่วน และใช้ AI ช่วยดีบัก |
+| Local-first Web | เว็บแอปที่ทำงานบนเครื่องผู้ใช้ได้เป็นหลักและเชื่อมกับ AI |
 
-> 💡 *"AI won't replace developers, but developers who use AI will replace those who don't."*
+## ผลงาน
 
----
+| โปรเจค | รายละเอียด | เทคโนโลยี |
+| :--- | :--- | :--- |
+| [BFhotel Management System](https://github.com/MonDevx2/HotelManagement) | ระบบจัดการโรงแรม: เว็บจองห้อง + PromptPay, แอป Front Desk, รายงาน Night Audit | Spring Boot 4, Next.js 15, Rust + Tauri v2, PostgreSQL 16 |
+| [BF-property](https://github.com/MonDevx2/BF-property) | แพลตฟอร์มซื้อขายและเช่าอสังหาริมทรัพย์ พร้อมแชทเรียลไทม์และ Agent CRM | Rust (Axum), PostgreSQL 17, Next.js 16 |
+| [BF-property-Mobile](https://github.com/MonDevx2/BF-property-Mobile) | แอปมือถือของ BF-property ใช้ API ชุดเดียวกัน | Flutter 3.50, Riverpod, GoRouter |
+| [Mini Project Dictionary](https://github.com/MonDevx2/Mini-project-dictionary-application) | พจนานุกรมอังกฤษ ↔ ไทย แบบออฟไลน์ พร้อมเกมฝึกคำศัพท์ | Flutter, SQLite (LEXiTRON) |
 
-## 🎯 2026 Goals
+## เทคโนโลยีที่ใช้
 
-<table>
-  <tr>
-    <td>🧠 <strong>AI-Driven UI</strong></td>
-    <td>Implementing interfaces that evolve based on user behavior</td>
-  </tr>
-  <tr>
-    <td>⚙️ <strong>Autonomous Workflows</strong></td>
-    <td>Building self-healing CI/CD pipelines and AI-assisted debugging</td>
-  </tr>
-  <tr>
-    <td>🌐 <strong>Next-Gen Web</strong></td>
-    <td>Developing local-first, AI-integrated web applications</td>
-  </tr>
-</table>
+| ส่วน | เทคโนโลยี |
+| :--- | :--- |
+| Frontend | React, Next.js, Vue.js, TypeScript, Tailwind CSS |
+| Mobile และ Desktop | Flutter, Tauri |
+| Backend | Spring Boot (Java/Kotlin), Rust (Axum), Node.js |
+| AI และ Automation | OpenAI API, LangChain, Ollama, n8n, Python |
+| ฐานข้อมูล | PostgreSQL, MongoDB, SQLite, Firebase |
+| DevOps | Docker, GitHub Actions, Kubernetes (กำลังศึกษา) |
 
----
-
-## 🔥 Currently Exploring
+## สถิติ GitHub
 
 <div align="center">
-
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
-
-</div>
-
----
-
-## 🛠️ Technology Stack
-
-<div align="center">
-
-### 🎨 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-
-### ⚙️ Backend
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-### 🤖 AI & Automation
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
-
-### 🗄️ Database & Cloud
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Insights
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MonDevx&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MonDevx&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="41%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=MonDevx&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MonDevx&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="41%" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MonDevx&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="70%" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MonDevx&theme=tokyonight&no-frame=true&no-bg=true&column=7" width="100%" alt="GitHub Trophies" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MonDevx&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MonDevx&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak" />
 </div>
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MonDevx/MonDevx/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MonDevx/MonDevx/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MonDevx/MonDevx/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/MonDevx/MonDevx/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
 
----
-
-## ⏱️ Weekly Coding Stats
+**เวลาเขียนโค้ดรายสัปดาห์ (WakaTime)**
 
 <!--START_SECTION:waka-->
 <!--END_SECTION:waka-->
 
----
+## ติดต่อ
 
-## 🤝 Let's Connect
+- GitHub: [github.com/MonDevx](https://github.com/MonDevx)
+- LinkedIn: [Peemapod Neamkur](https://th.linkedin.com/in/peemapod-neamkur-a3b6721a8)
 
-<div align="center">
+## เอกสารประกอบ
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://th.linkedin.com/in/peemapod-neamkur-a3b6721a8)
-&nbsp;
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MonDevx)
+| เอกสาร | Markdown | PDF |
+| :--- | :--- | :--- |
+| โปรไฟล์และรวมผลงาน | [README.md](README.md) | [MonDevx-Portfolio-TH.pdf](docs/MonDevx-Portfolio-TH.pdf) |
 
-<br/>
-
-*"Simplicity is the soul of efficiency."*
-
-**Happy Coding! 💻**
-
-<!-- Footer wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" />
-
-</div>
+ส่วนสถิติในหน้านี้อัปเดตอัตโนมัติด้วย GitHub Actions: `snake.yml` สร้างภาพงูทุกวัน และ `main.yml` ดึงสถิติจาก WakaTime (ต้องตั้ง secret `WAKATIME_API_KEY`)
